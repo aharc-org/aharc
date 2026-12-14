@@ -1,5 +1,5 @@
 /*  2-base.css
-    Oakwood Framework v4.1.03 table captiom added and col alignment
+    Oakwood Framework v4.1.04 table captiom added and col alignment blockquote margin-large
     CSS reset + bare element defaults. No classes. Copy-paste once, never touch.
 */
 
@@ -82,7 +82,7 @@ blockquote {
     max-width: var(--content-max-width);
     background: var(--bg-blockquote-table);
     padding: var(--spacing-medium);
-    margin: var(--spacing-small) auto;
+    margin: var(--spacing-large) auto;
     font-size: var(--font-fluid-body);
     font-style: italic;
 }
